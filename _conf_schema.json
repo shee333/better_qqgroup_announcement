@@ -1,0 +1,36 @@
+{
+  "embedding_provider_id": {
+    "description": "Embedding Provider ID",
+    "type": "string",
+    "hint": "留空时自动使用系统中第一个可用的 Embedding Provider，例如你已配置的 text-embedding-v4。"
+  },
+  "qa_enabled": {
+    "description": "启用群公告问答增强",
+    "type": "bool",
+    "default": true
+  },
+  "qa_top_k": {
+    "description": "问答注入公告数量",
+    "type": "int",
+    "default": 3,
+    "slider": {"min": 1, "max": 8, "step": 1}
+  },
+  "search_top_k": {
+    "description": "工具搜索返回公告数量",
+    "type": "int",
+    "default": 5,
+    "slider": {"min": 1, "max": 10, "step": 1}
+  },
+  "auto_sync_before_mutation": {
+    "description": "修改/替换前自动同步",
+    "type": "bool",
+    "default": true,
+    "hint": "发布新公告不会强制同步；替换公告前会先同步，避免基于旧缓存操作。"
+  },
+  "embedding_batch_size": {
+    "description": "向量化批大小",
+    "type": "int",
+    "default": 16,
+    "slider": {"min": 1, "max": 64, "step": 1}
+  }
+}

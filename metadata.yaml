@@ -1,0 +1,8 @@
+name: better_qqgroup_announcement
+display_name: Better QQ Group Announcement
+desc: 用自然语言智能阅读、同步和发布 QQ 群公告，并把公告作为问答上下文。
+version: v0.1.0
+author: shee33
+repo: https://github.com/shee333/better_qqgroup_announcement
+support_platforms:
+  - aiocqhttp
