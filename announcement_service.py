@@ -46,7 +46,11 @@ class AnnouncementService:
         bot = getattr(event, "bot", None)
         if bot is None:
             raise ValueError("当前平台事件没有 aiocqhttp bot 客户端")
-        params: dict[str, Any] = {"group_id": int(group_id), "content": content}
+        params: dict[str, Any] = {
+            "group_id": int(group_id),
+            "content": content,
+            "confirm_required": 0,
+        }
         if image_path:
             params["image"] = str(image_path)
         await bot._send_group_notice(**params)
