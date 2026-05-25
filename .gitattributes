@@ -1,0 +1,7 @@
+__pycache__/ export-ignore
+*.py[cod] export-ignore
+.ruff_cache/ export-ignore
+.pytest_cache/ export-ignore
+.env export-ignore
+.gitignore export-ignore
+.gitattributes export-ignore
